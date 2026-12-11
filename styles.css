@@ -62,3 +62,44 @@ body {
 p {
   margin: 6px 0;
 }
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-heading {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 64px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.blue-box {
+  width: 70px;
+  height: 70px;
+  padding: 40px;
+  outline: 4px solid #3882f6;
+  border-radius: 8px;
+}
+
+.text {
+  text-align: center;
+  color: slategray;
+}
