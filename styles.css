@@ -103,3 +103,27 @@ p {
   text-align: center;
   color: slategray;
 }
+
+.quote-section {
+  background-color: #e5e7eb;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+  padding: 48px;
+  margin-top: 48px;
+}
+
+.quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote-person {
+  font-size: 24px;
+  font-weight: 600;
+  align-self: center;
+  padding-left: 500px;
+}
